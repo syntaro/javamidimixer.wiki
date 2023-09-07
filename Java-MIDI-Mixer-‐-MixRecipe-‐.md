@@ -4,6 +4,9 @@ Welcome to the "Java MIDI Mixer - MixRecipe -" wiki!
 
 FolderBrowserについて、レイアウト変更。
 Padについて、入力信号範囲、と、ON値範囲にわける。
+タブ画面だけでなく、MultipleDocumentInterfaceときりかられるようにする。
 
 ここまでできたら、いよいよ、コントローラー画面と、コントロール画面をつなげる。
 データ構造はできてるので、UIを考えて、メソッドを呼ぶだけでいいはず。
+
+最期、VSTも、MDIとしてオーナーウィンドウを設置する。
